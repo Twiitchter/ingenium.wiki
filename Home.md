@@ -12,23 +12,31 @@ Please search within the below:
 ***
 ## [Client](https://github.com/Ingenium-Games/ore/wiki/Client)
 
+### 1. Layout
+### 2. Functions
+### 3. Events
+### 4. Data
 
-<br>
 <br>
 
 ***
 ## [Server](https://github.com/Ingenium-Games/ore/wiki/Server)
 
+### 1. Layout
+### 2. Functions
+### 3. Events
+### 4. Data
 
-
-<br>
 <br>
 
 ***
 ## [Shared](https://github.com/Ingenium-Games/ore/wiki/Shared)
 
+### 1. Layout
+### 2. Functions
+### 3. Events
+### 4. Data
 
-<br>
 <br>
 
 ***
