@@ -17,7 +17,7 @@ Please search within the below:
 <br>
 
 ***
-## Server
+## [Server](https://github.com/Ingenium-Games/ore/wiki/Server)
 
 
 
@@ -25,7 +25,7 @@ Please search within the below:
 <br>
 
 ***
-## Shared
+## [Shared](https://github.com/Ingenium-Games/ore/wiki/Shared)
 
 
 <br>
