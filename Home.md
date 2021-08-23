@@ -10,7 +10,7 @@ This is a constant work in progress, please be aware changes will be made.
 
 Please search within the below:
 ***
-## Client
+## [Client](https://github.com/Ingenium-Games/ore/wiki/Client)
 
 
 <br>
