@@ -1,5 +1,4 @@
-# Home
-### **Putting the (c).ore in FiveM : [ORE] c = exports.c:ore()**
+### **Ingenium Games Core Framework**
 <br>
 
 Welcome to the technical wiki on the ore framework.
