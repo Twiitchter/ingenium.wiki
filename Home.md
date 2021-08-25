@@ -1,7 +1,7 @@
 ### **Ingenium Games Core Framework**
 <br>
 
-Welcome to the technical wiki on the ore framework.
+Welcome to the technical wiki on the ig.core framework.
 
 This is a constant work in progress, please be aware changes will be made.
 <br>
