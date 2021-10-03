@@ -1,8 +1,3 @@
-# **Wiki: Ingenium Games Core Framework [ig.core]**
-
-<br>
-<br>
-
 Welcome to the technical wiki on the ig.core framework.
 
 <br>
@@ -28,7 +23,7 @@ Most of the information within this wiki is also within the code itself, however
 <br>
 
 ## Table of Contents
-__(As version 0.6.1)__
+__(As version x.x.x)__
 
 <br>
 
