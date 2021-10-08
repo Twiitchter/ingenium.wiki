@@ -10,10 +10,6 @@ Contains a relationship table based on the default groups, plus any additional c
 
 <br>
 
-## Functions
-
-<br>
-
 ### c.affil.GetGroups()
 
 ```lua
