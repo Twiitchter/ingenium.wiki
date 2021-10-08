@@ -13,6 +13,7 @@ end
 ## c.affil.AddGroupToTable(name, grouphash, relations)
 
 ```lua
+--- [Internal Function] - Add the created group to a table.
 ---@param name string "Name of group : 'NAME'"
 ---@param grouphash string "Hash number of the group, typically starts with: '0x'"
 ---@param relations table "'Table of relations to iterate over : {["Companion"] = {}, ["Respect"] = {}, ["Like"] = {}, ["Nutral"] = {}, ["Dislike"] = {}, ["Hate"] = {}}'"
@@ -26,6 +27,7 @@ end
 ## c.affil.CreateGroup(name, relations)
 
 ```lua
+--- Returns the cappitalized name as entered and hash of the new group.
 ---@param str string "Can be lower case, will convert to UPPERCASE"
 ---@param relations table "'Table of relations to iterate over : {["Companion"] = {}, ["Respect"] = {}, ["Like"] = {}, ["Nutral"] = {}, ["Dislike"] = {}, ["Hate"] = {}}'"
 function c.affil.CreateGroup(str, relations)
