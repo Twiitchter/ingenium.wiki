@@ -1,6 +1,10 @@
 # _affiliation.lua
 
-## c.affil.GetGroups()
+## Contents
+
+Contains a relationship table based on the default groups, plus any additional custom groups you may manage, to then iterate over in loops to set aggression, peace or other factors.
+
+### c.affil.GetGroups()
 
 ```lua
 --- Returns Groups after merging the default and Newly created groups.
@@ -10,7 +14,7 @@ function c.affil.GetGroups()
 end
 ```
 
-## c.affil.AddGroupToTable(name, grouphash, relations)
+### c.affil.AddGroupToTable(name, grouphash, relations)
 
 ```lua
 --- [Internal Function] - Add the created group to a table.
@@ -24,7 +28,7 @@ function c.affil.AddGroupToTable(name, grouphash, relations)
 end
 ```
 
-## c.affil.CreateGroup(name, relations)
+### c.affil.CreateGroup(name, relations)
 
 ```lua
 --- Returns the cappitalized name as entered and hash of the new group.
@@ -39,6 +43,10 @@ end
 ```
 
 # _animations.lua
+
+## Contents
+
+Provides a few premade animations as an example, registered to event, bound to command within _commands.lua.
 
 # _anti.lua
 
