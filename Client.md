@@ -1,8 +1,18 @@
 # _affiliation.lua
 
+<br>
+
 ## Contents
 
+<br>
+
 Contains a relationship table based on the default groups, plus any additional custom groups you may manage, to then iterate over in loops to set aggression, peace or other factors.
+
+<br>
+
+## Functions
+
+<br>
 
 ### c.affil.GetGroups()
 
