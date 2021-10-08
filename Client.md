@@ -142,6 +142,52 @@ Provides a few premade animations as an example, registered to event, bound to c
 
 <br>
 
+## Contents
+
+<br>
+
+### c.time.GetTime()
+
+<br>
+
+Gets the time set by the server, leveraging convar "Time" 
+Note - "Server Time" is the convar for the real time of the server where is hosted, Pre being altered.
+
+<br>
+
+```lua
+--- Get the current server time based on the GetConvar("Time").
+function c.time.GetTime()
+    local time = GetConvar("Time", "00:00")
+    local hour = tonumber(time:sub(1,2))
+    local min = tonumber(time:sub(4,5))
+    return {hour, min}
+end
+```
+<br>
+
+### c.time.UpdateTime()
+
+<br>
+
+This alters a local variable that is then used on a loop to set the time constantly.
+I used to leverage a set milliseconds per minute native.
+But it stopped working at some point... to test out again eventually.
+
+<br>
+
+```lua
+-- Set a timeout loop to request the time again.
+function c.time.UpdateTime()
+    time = c.time.GetTime()
+    local function Do()
+        time = c.time.GetTime()
+        SetTimeout(c.min, Do)
+    end
+    SetTimeout(c.min, Do)
+end
+```
+
 # _var.lua
 
 <br>
